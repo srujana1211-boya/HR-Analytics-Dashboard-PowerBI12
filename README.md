@@ -44,3 +44,6 @@ Author
 Srujana Boya
 
 **Skills:** Power BI | SQL | Python | Excel | Data Analytics
+Dashboard Preview
+
+![HR Analytics Dashboard](HR_Analytics_Dashboard.png)
